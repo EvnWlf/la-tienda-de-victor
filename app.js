@@ -10,7 +10,7 @@ const HARDWARE_ITEMS = [
     specs: ['DDR5', '6000 MHz', 'CL30'],
     shortDesc: 'Kit de doble canal optimizado para plataformas AMD EXPO e Intel XMP 3.0.',
     fullDesc: 'Módulos DDR5 de alto rendimiento con disipador de aluminio anodizado, regulación de voltaje integrada y perfil de overclocking estable a 6000 MT/s.',
-    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="10" rx="1"/><line x1="6" y1="17" x2="6" y2="20"/><line x1="10" y1="17" x2="10" y2="20"/><line x1="14" y1="17" x2="14" y2="20"/><line x1="18" y1="17" x2="18" y2="20"/></svg>`
+    image: 'images/ram-ddr5.jpg'
   },
   {
     id: 'ram-kingston-ddr4',
@@ -23,7 +23,7 @@ const HARDWARE_ITEMS = [
     specs: ['DDR4', '3200 MHz', 'CL16'],
     shortDesc: 'Actualización económica y confiable para PCs de escritorio y gaming.',
     fullDesc: 'Kit de 16GB DDR4 a 3200 MHz con disipador de perfil bajo ideal para gabinetes compactos o disipadores de torre grandes.',
-    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="10" rx="1"/><line x1="6" y1="17" x2="6" y2="20"/><line x1="10" y1="17" x2="10" y2="20"/><line x1="14" y1="17" x2="14" y2="20"/><line x1="18" y1="17" x2="18" y2="20"/></svg>`
+    image: 'images/ram-ddr5.jpg'
   },
   {
     id: 'ram-sodimm-laptop',
@@ -36,7 +36,7 @@ const HARDWARE_ITEMS = [
     specs: ['DDR4 SO-DIMM', '3200 MHz', '1.2V'],
     shortDesc: 'Módulo para laptop compatible con la mayoría de equipos portátiles modernos.',
     fullDesc: 'Acelera la multitarea en tu laptop con 16GB DDR4 SO-DIMM de bajo consumo (1.2V) y carga instantánea Plug & Play.',
-    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="8" rx="1"/><line x1="7" y1="16" x2="7" y2="19"/><line x1="12" y1="16" x2="12" y2="19"/><line x1="17" y1="16" x2="17" y2="19"/></svg>`
+    image: 'images/ram-ddr5.jpg'
   },
   {
     id: 'ssd-samsung-990',
@@ -49,7 +49,7 @@ const HARDWARE_ITEMS = [
     specs: ['M.2 2280', 'PCIe 4.0', '7450 MB/s'],
     shortDesc: 'Velocidad extrema para sistema operativo, edición 4K y tiempos de carga mínimos.',
     fullDesc: 'Unidad de estado sólido PCIe 4.0 NVMe con controlador de níquel para control térmico superior y hasta 7,450 MB/s en lectura secuencial.',
-    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="2"/><line x1="7" y1="10" x2="13" y2="10"/><line x1="7" y1="14" x2="11" y2="14"/></svg>`
+    image: 'images/ssd-nvme.jpg'
   },
   {
     id: 'ssd-kingston-nv2',
@@ -62,7 +62,7 @@ const HARDWARE_ITEMS = [
     specs: ['2 TB', 'PCIe 4.0', '3500 MB/s'],
     shortDesc: 'Gran capacidad de 2TB en formato compacto M.2 para juegos y biblioteca de archivos.',
     fullDesc: 'Almacenamiento NVMe Gen 4x4 ideal para laptops delgadas y PCs de escritorio que necesitan 2TB rápidos sin cables SATA.',
-    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="2"/><line x1="7" y1="10" x2="13" y2="10"/><line x1="7" y1="14" x2="11" y2="14"/></svg>`
+    image: 'images/ssd-nvme.jpg'
   },
   {
     id: 'cpu-ryzen-7',
@@ -75,7 +75,7 @@ const HARDWARE_ITEMS = [
     specs: ['8 Núcleos', '16 Hilos', 'AM5 / 5.4GHz'],
     shortDesc: 'Arquitectura Zen 4 desbloqueada para gaming competitivo y productividad exigente.',
     fullDesc: 'Procesador de 8 núcleos y 16 hilos con soporte para memoria DDR5 y PCIe 5.0 en plataforma AM5. Reloj boost de hasta 5.4 GHz.',
-    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>`
+    image: 'images/cpu.jpg'
   },
   {
     id: 'cpu-intel-i5',
@@ -88,7 +88,7 @@ const HARDWARE_ITEMS = [
     specs: ['14 Núcleos', '20 Hilos', 'LGA1700'],
     shortDesc: 'Arquitectura híbrida de alto desempeño para streaming, diseño y juegos.',
     fullDesc: 'Combina 6 núcleos de rendimiento y 8 de eficiencia con frecuencia turbo de hasta 5.3 GHz. Compatible con placas LGA1700 DDR4 y DDR5.',
-    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>`
+    image: 'images/cpu.jpg'
   },
   {
     id: 'gpu-rtx-4060',
@@ -101,7 +101,7 @@ const HARDWARE_ITEMS = [
     specs: ['8GB GDDR6', 'DLSS 3', 'PCIe 4.0'],
     shortDesc: 'Gráficos Ray Tracing y DLSS 3 con doble ventilador Axial-tech silencioso.',
     fullDesc: 'Excelente rendimiento en 1080p Ultra y 1440p con bajo consumo eléctrico (115W TDP) y diseño compacto de 2 ventiladores.',
-    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="8" cy="12" r="2.5"/><circle cx="16" cy="12" r="2.5"/></svg>`
+    image: 'images/gpu.jpg'
   },
   {
     id: 'mobo-msi-b650',
@@ -114,7 +114,7 @@ const HARDWARE_ITEMS = [
     specs: ['Socket AM5', 'DDR5', 'Wi-Fi 6E'],
     shortDesc: 'Placa ATX robusta con VRM de 14+2 fases, triple M.2 y red 2.5G LAN.',
     fullDesc: 'Diseñada para Ryzen serie 7000/8000/9000 con disipadores extendidos, audio HD y conectividad Wi-Fi 6E + Bluetooth 5.3.',
-    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="7" y1="8" x2="12" y2="8"/><line x1="7" y1="12" x2="17" y2="12"/><rect x="14" y="6" width="3" height="3"/></svg>`
+    image: 'images/motherboard.jpg'
   },
   {
     id: 'psu-corsair-750',
@@ -127,7 +127,7 @@ const HARDWARE_ITEMS = [
     specs: ['750W', '80+ Gold', 'Full Modular'],
     shortDesc: 'Certificación 80 PLUS Gold, cables totalmente modulares y estándar ATX 3.0.',
     fullDesc: 'Entrega energía limpia y silenciosa con modo Zero RPM en cargas bajas y conector 12VHPWR incluido para GPUs modernas.',
-    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>`
+    image: 'images/psu.jpg'
   },
   {
     id: 'case-corsair-4000d',
@@ -140,7 +140,7 @@ const HARDWARE_ITEMS = [
     specs: ['ATX', 'Panel Mesh', 'Vidrio Templado'],
     shortDesc: 'Flujo de aire optimizado con panel frontal perforado y gestión de cables RapidRoute.',
     fullDesc: 'Soporta radiadores de hasta 360mm, tarjetas gráficas de gran tamaño y cuenta con USB-C frontal de alta velocidad.',
-    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="9" y1="6" x2="15" y2="6"/><circle cx="12" cy="17" r="1"/></svg>`
+    image: 'images/pc-case.jpg'
   },
   {
     id: 'mouse-logitech-gpro',
@@ -153,7 +153,7 @@ const HARDWARE_ITEMS = [
     specs: ['Sensor HERO', '12,000 DPI', '1 ms Wireless'],
     shortDesc: 'Respuesta inalámbrica de nivel competitivo con hasta 250 horas de batería.',
     fullDesc: 'Ligero (99g), preciso y portátil gracias a su receptor USB integrado. Ideal para trabajo diario o gaming sin cables.',
-    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="5"/><line x1="12" y1="6" x2="12" y2="10"/></svg>`
+    image: 'images/mouse.jpg'
   }
 ];
 
@@ -276,12 +276,12 @@ function renderCatalog() {
           <span class="hw-brand">${item.brand}</span>
           <span class="hw-stock">${item.stock}</span>
         </div>
-        <div class="hw-visual">
-          <div class="hw-icon" aria-hidden="true">${item.icon}</div>
-          <div>
-            <h3 class="hw-title">${item.title}</h3>
-            <div class="hw-sku">${item.sku}</div>
-          </div>
+        <div class="hw-image-box">
+          <img src="${item.image}" alt="${item.title}" loading="lazy" />
+        </div>
+        <div class="hw-head-info">
+          <h3 class="hw-title">${item.title}</h3>
+          <div class="hw-sku">${item.sku}</div>
         </div>
         <div class="hw-specs">
           ${item.specs.map((spec) => `<span class="spec-chip">${spec}</span>`).join('')}
@@ -399,6 +399,9 @@ function openSpecsModal(id) {
     <div class="hw-top" style="margin-bottom: 0.75rem;">
       <span class="hw-brand">${item.brand}</span>
       <span class="hw-stock">${item.stock}</span>
+    </div>
+    <div class="hw-image-box modal-image-box">
+      <img src="${item.image}" alt="${item.title}" />
     </div>
     <h2 id="detailTitle" style="font-size: 1.3rem; margin-bottom: 0.35rem;">${item.title}</h2>
     <div class="hw-sku" style="margin-bottom: 0.85rem;">SKU: ${item.sku}</div>
